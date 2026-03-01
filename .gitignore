@@ -94,6 +94,7 @@ unsuccessfulbuild
 # Credentials and sensitive files
 *.conf
 !credentials.conf
+!botconfig.conf
 *.key
 *.pem
 *.secret

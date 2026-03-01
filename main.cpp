@@ -11,7 +11,8 @@ void PrintBanner() {
     std::cout << " |_____/ \\__,_|_|  |_|\\_\\ |_|   |_|\\__, |\\___| |_|  |_|\\___/ \\___/|_|\\_\\\n";
     std::cout << "                                    __/ |                               \n";
     std::cout << "                                   |___/                                \n";
-    std::cout << "  [ Dark Ages Game Bot ]\n\n";
+    std::cout << "  [ Dark Ages Bot Suite ]\n";
+    std::cout << "  Combat | Heal | Buff | Loot | Chat Commands\n\n";
 }
 
 int main() {

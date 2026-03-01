@@ -22,4 +22,8 @@
 #include <atomic>
 #include <chrono>
 #include <iomanip>
+#include <map>
+#include <sstream>
+#include <cmath>
+#include <functional>
 #pragma comment(lib, "psapi.lib")

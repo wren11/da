@@ -170,6 +170,14 @@
   <ItemGroup>
     <ClCompile Include="Operations\AddCustomUserToListOperation.cpp" />
     <ClCompile Include="Operations\ParseWorldUserListOperation.cpp" />
+    <ClCompile Include="Operations\SpellCastOperation.cpp" />
+    <ClCompile Include="Operations\UseSkillOperation.cpp" />
+    <ClCompile Include="Operations\AttackOperation.cpp" />
+    <ClCompile Include="Operations\PickupItemOperation.cpp" />
+    <ClCompile Include="Operations\ChatOperation.cpp" />
+    <ClCompile Include="Operations\TurnOperation.cpp" />
+    <ClCompile Include="Operations\RefreshOperation.cpp" />
+    <ClCompile Include="Operations\UseItemOperation.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
@@ -186,12 +194,26 @@
     <ClCompile Include="Operations\LoginOperation.cpp" />
     <ClCompile Include="Operations\PacketOperation.cpp" />
     <ClCompile Include="Config\Configuration.cpp" />
+    <ClCompile Include="Config\BotConfiguration.cpp" />
     <ClCompile Include="Bot\GameBot.cpp" />
+    <ClCompile Include="Bot\CombatManager.cpp" />
+    <ClCompile Include="Bot\HealManager.cpp" />
+    <ClCompile Include="Bot\BuffManager.cpp" />
+    <ClCompile Include="Bot\LootManager.cpp" />
+    <ClCompile Include="Bot\ChatCommandHandler.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Operations\AddCustomUserToListOperation.h" />
     <ClInclude Include="Operations\OperationBase.h" />
     <ClInclude Include="Operations\ParseWorldUserListOperation.h" />
+    <ClInclude Include="Operations\SpellCastOperation.h" />
+    <ClInclude Include="Operations\UseSkillOperation.h" />
+    <ClInclude Include="Operations\AttackOperation.h" />
+    <ClInclude Include="Operations\PickupItemOperation.h" />
+    <ClInclude Include="Operations\ChatOperation.h" />
+    <ClInclude Include="Operations\TurnOperation.h" />
+    <ClInclude Include="Operations\RefreshOperation.h" />
+    <ClInclude Include="Operations\UseItemOperation.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="Hooks.h" />
     <ClInclude Include="Callbacks\PacketCallbacks.h" />
@@ -200,13 +222,23 @@
     <ClInclude Include="Memory\MemoryManager.h" />
     <ClInclude Include="Memory\Process.h" />
     <ClInclude Include="Operations\GameAddresses.h" />
+    <ClInclude Include="Operations\GameConstants.h" />
     <ClInclude Include="Operations\IOperation.h" />
     <ClInclude Include="Operations\WalkOperation.h" />
     <ClInclude Include="Operations\FollowOperation.h" />
     <ClInclude Include="Operations\LoginOperation.h" />
     <ClInclude Include="Operations\PacketOperation.h" />
     <ClInclude Include="Config\Configuration.h" />
+    <ClInclude Include="Config\BotConfiguration.h" />
     <ClInclude Include="Bot\GameBot.h" />
+    <ClInclude Include="Bot\CombatManager.h" />
+    <ClInclude Include="Bot\HealManager.h" />
+    <ClInclude Include="Bot\BuffManager.h" />
+    <ClInclude Include="Bot\LootManager.h" />
+    <ClInclude Include="Bot\ChatCommandHandler.h" />
+    <ClInclude Include="State\PlayerState.h" />
+    <ClInclude Include="State\EntityTracker.h" />
+    <ClInclude Include="State\SpellBook.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
